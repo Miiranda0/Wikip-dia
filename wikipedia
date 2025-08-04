@@ -1,0 +1,159 @@
+
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página Principal</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        .logo {
+            padding: 10px 20px;
+        }
+
+        .bar {
+            height: 2px;
+            background-color: #ccc;
+        }
+
+        .content {
+            display: flex;
+            padding: 20px;
+            gap: 20px;
+        }
+
+        .sidebar, .anchors {
+            width: 15%;
+        }
+
+        .sidebar h2, .anchors h2 {
+            font-size: 1.1rem;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+        }
+
+        .sidebar ul, .anchors ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .sidebar li, .anchors li {
+            margin-bottom: 10px;
+        }
+
+        .sidebar a, .anchors a {
+            text-decoration: none;
+            color: #1a73e8;
+        }
+
+        .main {
+            width: 70%;
+        }
+
+        .main h1 {
+            margin-top: 20px;
+            font-size: 1.5rem;
+        }
+
+        .main ul {
+            list-style: disc;
+            margin-left: 20px;
+        }
+
+        figure {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        figure img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        figcaption {
+            font-size: 0.9rem;
+            color: #555;
+        }
+
+        .footer {
+            height: 100px;
+            background-color: #f1f1f1;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="logo">
+        <img src="transferir (5).jpeg" width="100" alt="Logo">
+    </div>
+
+    <div class="bar"></div>
+
+    <div class="content">
+
+        <!-- Menu lateral esquerdo -->
+        <div class="sidebar">
+            <h2>Série de TV</h2>
+            <ul>
+               
+            </ul>
+        </div>
+
+        <!-- Conteúdo principal -->
+        <div class="main">
+            <h1 id="sobre">Sobre o filme</h1>
+            <p>Gente Grande (no original, Grown Ups) é um filme de comédia estadunidense de 2010 dirigido por Dennis Dugan, escrito por Fred Wolf e Adam Sandler, que também protagoniza o filme junto com Kevin James, Chris Rock, David Spade, Rob Schneider, Salma Hayek, Maya Rudolph e Maria Bello. Foi produzido pela empresa de Sandler, a Happy Madison Productions, e distribuído pela Columbia/Sony Pictures.</p>
+            <p>O filme conta a história de cinco amigos de longa data que venceram o campeonato de basquete do ensino médio em 1978. Eles se reencontram três décadas depois para celebrar o feriado de 4 de julho depois de saber da morte repentina de seu treinador de basquete.</p>
+            <p>Grown Ups foi lançado nos cinemas dos Estados Unidos em 25 de junho de 2010. Apesar de ter recebido críticas desfavoráveis​, o filme se tornou um sucesso de bilheteria, arrecadando US$ 271 milhões mundialmente. Uma sequência intitulada Grown Ups 2 foi lançada em 2013.</p>
+
+            <h1 id="elenco">Elenco</h1>
+            <ul>
+                <li>Adam Sandler como Lenny Feder</li>
+                <li>Kevin James como Eric Lamonsoff</li>
+                <li>Chris Rock como Kurt McKenzie</li>
+                <li>David Spade como Marcus Higgins</li>
+                <li>Rob Schneider como Rob Hilliard</li>
+                <li>Salma Hayek como Roxanne Chase-Feder</li>
+                <li>Maya Rudolph como Deanne McKenzie</li>
+                <li>Maria Bello como Sally Lamonsoff</li>
+                <li>Joyce Van Patten como Gloria</li>
+                <li>Tim Meadows como Malcolm</li>
+            </ul>
+
+            <h1 id="bilheteria">Bilheteria</h1>
+            <p>O filme se tornou um sucesso de bilheteria arrecadando 162 001 186 dólares nos Estados Unidos e 109 429 003 dólares em outros países, com um total mundial de 271 430 189 dólares. Satisfeito com a receita bruta do filme, Adam Sandler mostrou seu apreço pelos colegas de elenco comprando novíssimos carros desportivos Maserati para os atores.</p>
+
+            <h1 id="premios">Prêmios</h1>
+            <p>Rob Schneider foi nomeado para uma Framboesa de Ouro na categoria de Pior Ator Coadjuvante em cinema pelo seu papel em Grown Ups como Rob Hilliard, mas perdeu o troféu para Jackson Rathbone por The Last Airbender e The Twilight Saga: Eclipse.</p>
+            <p>O filme ganhou o prêmio de "Melhor Fala de um Filme" durante o MTV Movie Awards de 2011 pela fala "Eu quero comprar meu chocolate desperdiçado!", dita por Becky, interpretada por Alexys Nycole Sanchez.</p>
+
+            <figure>
+                <img src="transferir (4).jpeg" alt="Gente Grande">
+                <figcaption>Gente Grande - Filme</figcaption>
+            </figure>
+        </div>
+
+        <!-- Âncoras laterais à direita -->
+        <div class="anchors">
+            <h2>Neste Artigo</h2>
+            <ul>
+                <li><a href="#sobre">Sobre o Filme</a></li>
+                <li><a href="#elenco">Elenco</a></li>
+                <li><a href="#bilheteria">Bilheteria</a></li>
+                <li><a href="#premios">Prêmios</a></li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="footer"></div>
+
+</body>
+</html>
